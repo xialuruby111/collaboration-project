@@ -7,7 +7,7 @@ format: html
 
 ## 1. Project Background
 
-This project provides statistical consulting support for researcher **Karl Berator**.The primary goal is to analyze the dataset provided to address his core research questions, even though instructions may be "untimely and ambiguous".
+This project provides statistical consulting support for researcher **Karl Berator**.The primary goal is to analyze the dataset provided to address his core research questions.
 
 ------------------------------------------------------------------------
 
